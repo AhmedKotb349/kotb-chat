@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox fx:controller="app.kotb.TertiaryController"
+      xmlns="http://javafx.com/javafx/25"
+      xmlns:fx="http://javafx.com/fxml/1"
+      spacing="10"
+      prefWidth="800"
+      prefHeight="500"
+      style="-fx-background-color: #1abc9c; -fx-padding: 15;">
+
+    <Label text="Notes"
+           style="-fx-text-fill: white; -fx-font-size: 22px;"/>
+
+    <!-- Write new note -->
+    <TextArea fx:id="noteInput"
+              promptText="Write a new note..."
+              prefHeight="80"/>
+
+    <PasswordField fx:id="passwordField"
+               promptText="Password"/>
+
+    <Button text="Save Note"
+            onAction="#saveNote"
+            style="-fx-background-color: #27ae60; -fx-text-fill: white;"/>
+
+    <Separator/>
+
+    <!-- View notes -->
+    <TextArea fx:id="notesArea"
+              editable="false"
+              wrapText="true"
+              prefHeight="200"/>
+
+    <Separator/>
+
+    <!-- View other user notes -->
+    <TextField fx:id="otherUserField"
+               promptText="Username"/>
+
+    <PasswordField fx:id="otherPasswordField"
+               promptText="Note Password"/>
+
+    <Button text="View Notes"
+            onAction="#loadNotes"
+            style="-fx-background-color: #8e44ad; -fx-text-fill: white;"/>
+
+    <Button text="Back to Chat"
+            onAction="#back"
+            style="-fx-background-color: #2980b9; -fx-text-fill: white;"/>
+    
+    <!-- Dark/Light Toggle -->
+    <ToggleButton fx:id="darkToggle" text="🌙" onAction="#toggleDark"/>
+
+</VBox>

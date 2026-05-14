@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane fx:controller="app.kotb.SecondaryController"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            style="-fx-background-color: linear-gradient(to bottom, #2980b9, #6dd5fa);"
+            prefWidth="800"
+            prefHeight="500">
+
+    <top>
+        <ToggleButton fx:id="darkToggle" text="🌙" onAction="#toggleDark"
+                      style="-fx-font-weight: bold; -fx-padding: 5 10 5 10;" />
+    </top>
+
+    <center>
+        <TextArea fx:id="chatArea"
+                  editable="false"
+                  wrapText="true"
+                  style="-fx-font-size: 14px;"/>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <TextField fx:id="messageField" promptText="Type your message..." HBox.hgrow="ALWAYS"/>
+            <Button text="Send" onAction="#sendMessage"/>
+            <Button text="Notes" onAction="#openNotes"/>
+        </HBox>
+    </bottom>
+</BorderPane>
